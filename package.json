@@ -18,5 +18,8 @@
     "viem": "~2.41.2",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3"
+  },
+  "devDependencies": {
+    "@vue/devtools-api": "^8.0.5"
   }
 }
