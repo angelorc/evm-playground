@@ -16,6 +16,7 @@
     "eslint": "^9.0.0",
     "nuxt": "^4.2.2",
     "viem": "~2.41.2",
+    "vite-plugin-node-polyfills": "^0.24.0",
     "vue": "^3.5.25",
     "vue-router": "^4.6.3"
   },

@@ -4,6 +4,8 @@ import { useChainId, useConnect, useConnectors } from '@wagmi/vue'
 const chainId = useChainId()
 const { connect } = useConnect()
 const connectors = useConnectors()
+
+const connection = useConnection()
 </script>
 
 <template>
@@ -14,4 +16,6 @@ const connectors = useConnectors()
   >
     {{ connector.name }}
   </button>
+
+  Address: {{ connection.address }}
 </template>

@@ -1,8 +1,6 @@
 <template>
   <div>
     <NuxtRouteAnnouncer />
-    <ClientOnly>
-      <Connect />
-    </ClientOnly>
+    <Connect />
   </div>
 </template>
