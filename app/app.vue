@@ -2,7 +2,10 @@
   <div>
     <NuxtRouteAnnouncer />
     
-    <Connect />
+    <ClientOnly>
+      <Connect />
+      <Account />
+    </ClientOnly>
     
   </div>
 </template>
