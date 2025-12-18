@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { useConnection, useDisconnect } from '@wagmi/vue'
+import { useConnection } from '@wagmi/vue'
 
 const connection = useConnection()
-const disconnect = useDisconnect()
+// const disconnect = useDisconnect()
 </script>
 
 <template>
@@ -16,7 +16,7 @@ const disconnect = useDisconnect()
     status: {{ connection.status }}
   </div>
 
-  <button v-if="connection.status !== 'disconnected'" type="button" @click="disconnect.mutate()">
+  <!-- <button v-if="connection.status !== 'disconnected'" type="button" @click="disconnect.mutate()">
     Disconnect
-  </button>
+  </button> -->
 </template>
